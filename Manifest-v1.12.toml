@@ -260,7 +260,9 @@ weakdeps = ["Makie"]
 
 [[deps.BiophysicalBehaviour]]
 deps = ["BiophysicalGeometry", "ComponentArrays", "ConstructionBase", "DataInterpolations", "Enzyme", "Flatten", "FluidProperties", "HeatExchange", "Ipopt", "LinearAlgebra", "ModelParameters", "OrdinaryDiffEqTsit5", "Roots", "Setfield", "Unitful", "UnitfulMoles"]
-path = "C:/git/BiophysicalBehaviour.jl"
+git-tree-sha1 = "652e6ea787b5dfe3ec2c4fbc4ab2be7fa278ae6b"
+repo-rev = "arrest"
+repo-url = "https://github.com/BiophysicalEcology/BiophysicalBehaviour.jl"
 uuid = "17159459-d6a3-4a3d-a4c5-9872d9e70704"
 version = "0.1.0"
 
