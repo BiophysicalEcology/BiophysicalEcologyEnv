@@ -2916,7 +2916,7 @@ version = "0.3.2"
 
 [[deps.RasterDataSources]]
 deps = ["ASCIIrasters", "CRC32c", "Dates", "DelimitedFiles", "Downloads", "Extents", "HTTP", "JSON", "URIs", "ZipFile"]
-git-tree-sha1 = "da5f0fd5251ef4cd34246542002a406dfcb3701b"
+git-tree-sha1 = "3260b5113c76c4c77e95e49722bcffc4c139f2c8"
 repo-rev = "franken-seas5"
 repo-url = "https://github.com/mrke/RasterDataSources.jl"
 uuid = "3cb90ccd-e1b6-4867-9617-4276c8b2ca36"
